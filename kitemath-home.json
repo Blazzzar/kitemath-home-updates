@@ -2,6 +2,23 @@
 	"name": "Kitemath Home",
 	"slug": "kitemath-home",
 	"homepage": "https://github.com/Blazzzar/kitemath-home",
-	"channels": {},
-	"releases": []
+	"channels": {
+		"beta": {
+			"version": "0.1.0",
+			"requires": "5.8",
+			"tested": "6.5",
+			"requires_php": "7.4",
+			"download_url": "https://blazzzar.github.io/kitemath-home-updates/zips/kitemath-home-0.1.0.zip",
+			"sections": {
+				"changelog": "<h4>0.1.0</h4><p>First version: the kitemath.tools homepage, with the Kitemath logo and a colored block for Picky, Etchy, Dotty and Tracey. A block says \"Coming soon\" when its app is not active on the site.</p>"
+			}
+		}
+	},
+	"releases": [
+		{
+			"version": "0.1.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/kitemath-home-updates/zips/kitemath-home-0.1.0.zip"
+		}
+	]
 }
